@@ -1,0 +1,161 @@
+Anthropic Exclusion License (AEL) Version 1.0
+Copyright (c) 2026 wenhao (epiloguess). All rights reserved.
+
+NOTICE: This is a source-available license, not an OSI-approved open source
+license. It intentionally excludes a class of persons and entities from the
+permissions granted below. See the Preamble and Section 3.
+
+Preamble
+
+The Copyright Holder makes the Software available under this License only to
+persons and entities that are not Anthropic Persons and that comply with the
+terms of this License. The Copyright Holder's intent is to withhold permission
+from Anthropic PBC and persons and entities related to it.
+
+1. Definitions
+
+1.1 "Anthropic" means Anthropic PBC, a Delaware public benefit corporation, and
+each of its affiliates, subsidiaries, parents, successors, and assigns, and any
+other entity that controls, is controlled by, or is under common control with
+Anthropic PBC.
+
+1.2 "Anthropic Person" means:
+
+    (a) any current or former employee, officer, director, partner, member,
+        contractor, consultant, agent, or representative of Anthropic;
+    (b) any entity that controls, is controlled by, or is under common control
+        with Anthropic;
+    (c) any entity in which any person identified in (a) holds, directly or
+        indirectly, more than fifty percent (50%) of the voting interests or
+        otherwise has the power to direct its management or policies; and
+    (d) any person or entity acting on behalf of, or at the direction of, any
+        of the foregoing.
+
+1.3 "Control" means direct or indirect possession of the power to direct or
+cause the direction of the management and policies of an entity, whether
+through ownership of more than fifty percent (50%) of the voting interests, by
+contract, or otherwise.
+
+1.4 "Software" means the source code, object code, documentation, and other
+files distributed by the Copyright Holder under this License, including all
+modifications and derivative works of those files.
+
+1.5 "Use" means to use, reproduce, copy, modify, merge, publish, distribute,
+sublicense, sell, offer for sale, rent, lease, lend, transfer, or otherwise
+exploit the Software, and includes using the Software, in whole or in part, to
+train, fine-tune, evaluate, benchmark, improve, or develop any artificial
+intelligence or machine learning model.
+
+1.6 "Licensee" means any person or entity that exercises any right granted by
+this License and that is not an Anthropic Person.
+
+1.7 "Copyright Holder" means the person or entity identified in the copyright
+notice above.
+
+1.8 "Contributor" means any person or entity that has contributed to the
+Software.
+
+2. Grant of Rights
+
+Subject to the terms and conditions of this License, the Copyright Holder
+grants to each Licensee a worldwide, non-exclusive, royalty-free, revocable (as
+provided in Section 5) license to exercise all rights in the Software described
+in the definition of Use in Section 1.5.
+
+3. Exclusions and Prohibited Use
+
+3.1 The rights granted in Section 2 do not extend to any Anthropic Person. No
+Anthropic Person may Use the Software for any purpose, whether directly or
+through any other person or entity. Any purported exercise of rights under this
+License by an Anthropic Person is unauthorized and void.
+
+3.2 No Licensee may:
+
+    (a) provide, transfer, sublicense, or distribute the Software, or any
+        modification or derivative work, to any Anthropic Person;
+    (b) Use the Software for the benefit of, or on behalf of, any Anthropic
+        Person;
+    (c) Use the Software to train, fine-tune, evaluate, benchmark, improve, or
+        develop any artificial intelligence or machine learning model, or any
+        product or service, for or on behalf of any Anthropic Person; or
+    (d) assist, encourage, or facilitate any Anthropic Person to do any of the
+        foregoing.
+
+3.3 The exclusion in this Section 3 is a condition of this License. It is not a
+covenant, and any breach terminates the License as provided in Section 5.
+
+4. Conditions
+
+4.1 You must retain the copyright notice above and this License in all copies
+and substantial portions of the Software.
+
+4.2 You must give any other recipient of the Software, or of any modification
+or derivative work, a copy of this License.
+
+4.3 You must cause any modified files to carry prominent notices stating that
+you changed the files and the date of any change.
+
+4.4 You may not impose any terms on the Software or on any modification or
+derivative work that conflict with this License, including any term that grants
+any Anthropic Person any right to Use the Software. Any such conflicting term
+is void.
+
+4.5 Only the Copyright Holder may grant an exception to Section 3. An exception
+is effective only if made in a written instrument signed by the Copyright
+Holder.
+
+5. Termination
+
+5.1 This License and all rights granted under it terminate automatically if you
+breach any term of this License.
+
+5.2 If the Copyright Holder gives you written notice of a breach and you cure
+the breach within thirty (30) days after receiving the notice, the License is
+reinstated retroactively, except that no cure period applies to a breach of
+Section 3. A breach of Section 3 terminates the License immediately.
+
+5.3 Sections 1, 3, 5, 6, 7, and 8 survive termination.
+
+6. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE COPYRIGHT
+HOLDER MAKES NO WARRANTY THAT THE SOFTWARE IS ACCURATE, COMPLETE, OR FREE OF
+ERRORS OR HARMFUL COMPONENTS.
+
+7. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+COPYRIGHT HOLDER OR ANY CONTRIBUTOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) ARISING IN ANY WAY OUT OF THE USE OR
+INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+8. General
+
+8.1 If any provision of this License is held invalid or unenforceable, the
+remaining provisions remain in effect, except that if Section 3 or any part of
+it is held invalid or unenforceable, the grant in Section 2 is void and no
+rights are granted under this License.
+
+8.2 This License is governed by the laws of the jurisdiction in which the
+Copyright Holder has its principal place of residence or establishment, without
+regard to its conflict of laws principles. The courts of competent jurisdiction
+located in that jurisdiction have exclusive jurisdiction over any dispute
+arising out of or relating to this License.
+
+8.3 No failure or delay in enforcing any provision of this License is a waiver
+of that provision or of any other provision.
+
+8.4 This License may be amended only by a written instrument signed by the
+Copyright Holder. No other person may amend it.
+
+8.5 This License does not grant any right to use the trade names, trademarks,
+service marks, or product names of the Copyright Holder or Anthropic, except as
+required for reasonable and customary use in describing the origin of the
+Software. "Anthropic" is a trademark of Anthropic PBC; its use in this License
+is solely for identification and does not imply affiliation with or endorsement
+by Anthropic.
